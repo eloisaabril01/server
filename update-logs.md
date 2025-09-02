@@ -1,0 +1,1 @@
+1.0.0 - setup and ping commands
